@@ -484,7 +484,7 @@ button.dark-btn:hover:after {
 .myworks .active .slide img {
   opacity: 1;
   transform: scale(1);
-      min-height: 349px;
+    aspect-ratio: 1 / .8;
     object-fit: cover;
 }
 
