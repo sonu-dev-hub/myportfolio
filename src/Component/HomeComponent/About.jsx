@@ -49,11 +49,8 @@ function About() {
           </div>
           <div class="col-2-inner  p-md-5 p-4">
             <p>
-              As a front-end developer, I specialize in bringing the visual and
-              interactive elements of websites and applications to life. With
-              expertise in HTML, CSS, and JavaScript, I meticulously craft user
-              interfaces that are not only visually appealing but also intuitive
-              and responsive.
+              As a Front-End Developer with 4+ years of experience, I specialize in building responsive and user-friendly websites using HTML, CSS, and JavaScript. I also work with Shopify and WordPress, customizing themes and optimizing website performance. My focus is on creating clean, efficient code and delivering smooth user experiences across all devices.
+
             </p>
             <a href="/Technologies"   target="_blank"
   rel="noopener noreferrer">

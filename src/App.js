@@ -20,9 +20,7 @@ function App() {
         }
         if (elementTop < windowHeight - elementVisible) {
           container.classList.add("active");
-        } else {
-          container.classList.remove("active");
-        }
+        } 
       });
     };
 

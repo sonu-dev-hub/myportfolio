@@ -11,8 +11,6 @@ function Banner() {
         const elementVisible = 260;
         if (elementTop < windowHeight - elementVisible) {
           container.classList.add("active1");
-        } else {
-          container.classList.remove("active1");
         }
       });
     };
@@ -68,11 +66,7 @@ function Banner() {
               <span className="last-name">Ahirwar.</span>
             </h1>
             <p >
-              As a passionate front-end developer, I specialize in crafting
-              beautiful and intuitive user interfaces that captivate and engage
-              users. With 4 years of experience in web development, I bring a
-              keen eye for design, a strong understanding of user experience
-              principles, and expertise in the latest front-end technologies.
+              Frontend Developer with 4+ years of experience building responsive and user-friendly web interfaces using HTML, CSS, JavaScript, jQuery, Bootstrap, and REST APIs. Experienced in WordPress, Elementor, Divi, and Shopify theme customization with a strong focus on UI animations, mobile-first design, and performance optimization.
             </p>
             <a href="#about">
               <button className="mt-3 white-btn border-0 text-white">

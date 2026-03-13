@@ -430,7 +430,10 @@ button.dark-btn:hover:after {
   height: 60px;
   width: 60px;
 }
-
+.myworks .content h5 {
+    text-align: center;
+    text-transform: uppercase;
+}
 /* -------------------contact */
 .contact img {
   border-radius: 200px 0px;
@@ -481,6 +484,8 @@ button.dark-btn:hover:after {
 .myworks .active .slide img {
   opacity: 1;
   transform: scale(1);
+      min-height: 349px;
+    object-fit: cover;
 }
 
 .myworks .slider {
